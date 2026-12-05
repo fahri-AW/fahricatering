@@ -1,0 +1,1 @@
+import{redirect}from"next/navigation";import{getAdmin}from"@/lib/auth";import{AdminDashboard}from"@/components/admin-dashboard";export default async function Admin(){const admin=await getAdmin();if(!admin)redirect("/admin/login");return <AdminDashboard admin={admin}/>}

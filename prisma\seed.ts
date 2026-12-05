@@ -1,0 +1,21 @@
+import { PrismaClient } from "@prisma/client";
+import bcrypt from "bcryptjs";
+const db = new PrismaClient();
+const categories = [{name:"Nasi Box",slug:"nasi-box"},{name:"Prasmanan",slug:"prasmanan"},{name:"Snack Box",slug:"snack-box"},{name:"Paket Pernikahan",slug:"paket-pernikahan"},{name:"Paket Acara",slug:"paket-acara"},{name:"Kue & Dessert",slug:"kue-dessert"},{name:"Minuman",slug:"minuman"}];
+const products = [
+ {name:"Nasi Box Nusantara",slug:"nasi-box-nusantara",category:"Nasi Box",price:35000,image:"https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",description:"Santapan lengkap nan hangat, diracik untuk menemani hari istimewa Anda.",contents:["Nasi putih","Ayam bakar madu","Sambal pilihan","Tumis sayuran","Kerupuk & buah"],featured:true},
+ {name:"Prasmanan Selera Keluarga",slug:"prasmanan-selera-keluarga",category:"Prasmanan",price:65000,image:"https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",description:"Hidangan prasmanan pilihan yang mempertemukan keluarga dan sahabat.",contents:["Nasi putih","Ayam panggang rempah","Sapi lada hitam","Sayur capcay","Puding buah"],featured:true},
+ {name:"Snack Box Sore Hari",slug:"snack-box-sore-hari",category:"Snack Box",price:22000,image:"https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85",description:"Sajian ringan dengan cita rasa rumahan untuk jeda yang menyenangkan.",contents:["Lemper ayam","Kue sus vanila","Pastel sayur","Air mineral"],featured:true},
+ {name:"Pesta Pernikahan Elegan",slug:"pesta-pernikahan-elegan",category:"Paket Pernikahan",price:85000,image:"https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1000&q=85",description:"Kesan pertama yang berkesan dengan hidangan istimewa untuk hari bahagia.",contents:["Paket buffet premium","Dua pilihan hidangan utama","Pramusaji ramah","Dekorasi buffet"],featured:true},
+ {name:"Paket Meeting Produktif",slug:"paket-meeting-produktif",category:"Paket Acara",price:45000,image:"https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85",description:"Paket makan siang praktis untuk rapat, seminar, dan kegiatan kantor.",contents:["Nasi putih","Ayam teriyaki","Sayur segar","Buah potong","Air mineral"],featured:false},
+ {name:"Dessert Box Cokelat",slug:"dessert-box-cokelat",category:"Kue & Dessert",price:28000,image:"https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85",description:"Penutup manis buatan tangan untuk setiap perayaan.",contents:["Cake lembut","Cokelat premium","Krim ringan"],featured:false},
+ {name:"Es Teh Lemon Segar",slug:"es-teh-lemon-segar",category:"Minuman",price:12000,image:"https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=85",description:"Teh racikan pilihan dengan lemon segar.",contents:["Teh premium","Lemon segar","Pilihan manis"],featured:false}];
+async function main(){
+ for(const c of categories) await db.category.upsert({where:{slug:c.slug},create:c,update:{}});
+ if(process.env.ADMIN_EMAIL&&process.env.ADMIN_PASSWORD) await db.admin.upsert({where:{email:process.env.ADMIN_EMAIL},create:{email:process.env.ADMIN_EMAIL,passwordHash:await bcrypt.hash(process.env.ADMIN_PASSWORD,12)},update:{}});
+ for(const p of products){const category=await db.category.findUniqueOrThrow({where:{name:p.category}});const {category:_,...data}=p;await db.product.upsert({where:{slug:p.slug},create:{...data,categoryId:category.id,unit:"porsi"},update:{}});}
+ await db.businessSettings.upsert({where:{id:"main"},create:{whatsapp:process.env.WHATSAPP_NUMBER||""},update:{}});
+ if(!await db.gallery.count())await db.gallery.createMany({data:[{title:"Inspirasi sajian Nusantara",category:"Inspirasi",image:products[0].image,alt:"Sajian nasi dan lauk segar"},{title:"Hidangan prasmanan",category:"Prasmanan",image:products[1].image,alt:"Hidangan prasmanan tertata"},{title:"Inspirasi perayaan",category:"Inspirasi",image:products[3].image,alt:"Inspirasi hidangan untuk sebuah perayaan"},{title:"Inspirasi kudapan",category:"Inspirasi",image:products[2].image,alt:"Roti dan kudapan"}]});
+ console.log("Seed selesai.");
+}
+main().finally(()=>db.$disconnect());
