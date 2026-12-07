@@ -23,8 +23,8 @@ Ganti nama pengguna dan kata sandi contoh di `.env` **sebelum** seed. Akun admin
 ## Deploy ke Vercel
 
 1. Buat proyek PostgreSQL terkelola dan siapkan connection string yang dapat diakses dari Vercel. Pada pooler, gunakan URL runtime yang sesuai provider.
-2. Impor repositori ke Vercel dan set `DATABASE_URL`, `AUTH_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, dan `NEXT_PUBLIC_SITE_URL` sebagai environment variables. Tambahkan `WHATSAPP_NUMBER` bila ingin tersedia sejak seed.
-3. Build command menggunakan `prisma generate && next build`. Sebelum traffic produksi, jalankan `npm run db:deploy` terhadap database produksi lalu jalankan seed satu kali untuk admin dan katalog contoh, atau tambahkan konten langsung melalui dashboard.
+2. Impor repositori ke Vercel dan set `DATABASE_URL`, `AUTH_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, dan `NEXT_PUBLIC_SITE_URL` sebagai environment variables. Tambahkan `WHATSAPP_NUMBER` bila ingin tersedia sejak seed. Pastikan variabel database tersedia pada **Production Build**.
+3. `vercel.json` menjalankan migrasi Prisma dan seed sebelum build Next.js. Migrasi hanya menerapkan perubahan yang belum ada; seed aman diulang dan tidak menimpa produk/pengaturan yang sudah ada. Isi `ADMIN_EMAIL` dan `ADMIN_PASSWORD` agar akun admin awal dibuat.
 4. Pastikan semua harga, minimum order, foto berizin, kontak, alamat, privasi, dan zona layanan sudah diperbarui.
 
 `AUTH_SECRET` adalah rahasia server saja. `NEXT_PUBLIC_SITE_URL` harus menggunakan URL kanonis HTTPS saat live agar metadata dan sitemap benar.
