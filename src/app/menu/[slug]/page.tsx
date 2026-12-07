@@ -1,1 +1,33 @@
-import type{Metadata}from"next";import Image from"next/image";import Link from"next/link";import{notFound}from"next/navigation";import{ArrowRight,Check,Clock3}from"lucide-react";import{db}from"@/lib/db";import{rupiah}from"@/lib/utils";import{BookingForm}from"@/components/booking-form";type Props={params:Promise<{slug:string}>};export async function generateMetadata({params}:Props):Promise<Metadata>{const{slug}=await params;const p=await db.product.findUnique({where:{slug}});return p?{title:p.name,description:p.description,openGraph:{images:[p.image]}}:{title:"Menu tidak ditemukan"}}export default async function Detail({params}:Props){const{slug}=await params;const[p,setting,products]=await Promise.all([db.product.findUnique({where:{slug},include:{category:true}}),db.businessSettings.findUnique({where:{id:"main"}}),db.product.findMany({where:{active:true},select:{id:true,name:true,price:true,unit:true,minimumOrder:true}})]);if(!p||!p.active)notFound();const wa=setting?.whatsapp||process.env.WHATSAPP_NUMBER||"";return <main><div className="wrap" style={{padding:"24px 0",fontSize:12,color:"var(--muted)"}}><Link href="/menu">Menu</Link> / {p.category.name} / {p.name}</div><section className="wrap detail-grid" style={{display:"grid",gridTemplateColumns:"1.1fr .9fr",gap:48,paddingBottom:60}}><div style={{position:"relative",height:490,background:"var(--cream)"}}><Image src={p.image} alt={p.name} fill priority sizes="55vw" style={{objectFit:"cover"}}/></div><div style={{padding:"22px 0"}}><p className="eyebrow">{p.category.name}</p><h1 className="serif" style={{fontWeight:400,fontSize:48,lineHeight:1.1,color:"var(--forest)"}}>{p.name}</h1><p className="muted" style={{lineHeight:1.8,fontSize:14}}>{p.description}</p><div style={{fontSize:26,color:"var(--forest)",fontWeight:700,margin:"23px 0"}}>{rupiah(p.price)} <small className="muted" style={{fontSize:13,fontWeight:400}}> / {p.unit}</small></div><div style={{borderTop:"1px solid #e9e7df",paddingTop:18}}><b>Isi paket</b><ul style={{padding:0,listStyle:"none",lineHeight:2.1,fontSize:13}}>{p.contents.map(s=><li key={s}><Check size={14} color="var(--gold)" style={{marginRight:8,verticalAlign:"middle"}}/>{s}</li>)}</ul><p className="muted" style={{fontSize:12,display:"flex",gap:7}}><Clock3 size={14}/> Minimum pemesanan: {p.minimumOrder} {p.unit}</p></div><div style={{display:"flex",gap:11,marginTop:24,flexWrap:"wrap"}}><Link className="btn" href={wa?`https://wa.me/${wa.replace(/\D/g,"")}?text=${encodeURIComponent(`Halo Shafata Catering, saya tertarik dengan ${p.name}.`)}`:"/kontak"} target={wa?"_blank":undefined}>Tanya via WhatsApp <ArrowRight size={15}/></Link><Link className="btn btn-light" href={`/pesan?produk=${p.id}`}>Pesan sekarang</Link></div></div></section><section className="section" style={{background:"var(--cream)"}}><div className="wrap" style={{maxWidth:800}}><p className="eyebrow">Pesan paket ini</p><BookingForm products={products} initialId={p.id} whatsapp={wa}/></div></section></main>}
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ArrowRight, Check, Clock3 } from "lucide-react";
+import { db } from "@/lib/db";
+import { rupiah } from "@/lib/utils";
+import { BookingForm } from "@/components/booking-form";
+
+type Props = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const product = await db.product.findUnique({ where: { slug } });
+  return product ? { title: product.name, description: product.description, openGraph: { images: [product.image] } } : { title: "Menu tidak ditemukan" };
+}
+
+export default async function Detail({ params }: Props) {
+  const { slug } = await params;
+  const [product, setting, products] = await Promise.all([
+    db.product.findUnique({ where: { slug }, include: { category: true } }),
+    db.businessSettings.findUnique({ where: { id: "main" } }),
+    db.product.findMany({ where: { active: true }, select: { id: true, name: true, price: true, unit: true, minimumOrder: true } }),
+  ]);
+  if (!product || !product.active) notFound();
+  const whatsapp = setting?.whatsapp || process.env.WHATSAPP_NUMBER || "";
+  const contact = whatsapp ? `https://wa.me/${whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(`Halo Shafata Catering, saya tertarik dengan ${product.name}.`)}` : "/kontak";
+
+  return <main><div className="wrap detail-crumb"><Link href="/menu">Menu</Link> <span aria-hidden="true">/</span> {product.category.name} <span aria-hidden="true">/</span> {product.name}</div>
+    <section className="wrap detail-grid"><div className="detail-photo"><Image src={product.image} alt={product.name} fill priority sizes="(max-width:700px) 92vw, 55vw"/></div><div className="detail-copy"><p className="eyebrow">{product.category.name}</p><h1 className="detail-title">{product.name}</h1><p className="detail-description">{product.description}</p><div className="detail-price">{rupiah(product.price)} <span className="muted" style={{ fontSize: 12, fontWeight: 400 }}>/{product.unit}</span></div><div className="detail-contents"><b style={{ fontSize: 12 }}>Isi paket</b><ul>{product.contents.map(item => <li key={item}><Check size={14}/>{item}</li>)}</ul><p className="muted" style={{ display: "flex", alignItems: "center", gap: 7, fontSize: 11 }}><Clock3 size={14}/> Minimum {product.minimumOrder} {product.unit}</p></div><div className="detail-actions"><Link className="btn btn-gold" href={`/pesan?produk=${product.id}`}>Pesan paket ini <ArrowRight size={15}/></Link><Link className="btn btn-outline" href={contact} target={whatsapp ? "_blank" : undefined} rel={whatsapp ? "noreferrer" : undefined}>Tanya via WhatsApp</Link></div></div></section>
+    <section className="section section-cream"><div className="wrap" style={{ maxWidth: 970 }}><div className="section-head"><div><p className="eyebrow">Rencanakan pesanan</p><h2 className="section-title" style={{ fontSize: "clamp(32px,4vw,45px)" }}>Sesuaikan untuk acara Anda.</h2></div></div><BookingForm products={products} initialId={product.id} whatsapp={whatsapp}/></div></section>
+  </main>;
+}

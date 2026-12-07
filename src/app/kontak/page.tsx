@@ -1,1 +1,45 @@
-import type{Metadata}from"next";import{Instagram,MapPin,Phone,Mail}from"lucide-react";import{db}from"@/lib/db";import{ContactForm}from"@/components/contact-form";export const metadata:Metadata={title:"Kontak Shafata Catering",description:"Hubungi Shafata Catering untuk pemesanan, konsultasi menu, dan informasi layanan catering."};export default async function Kontak(){const s=await db.businessSettings.findUnique({where:{id:"main"}});const wa=s?.whatsapp||process.env.WHATSAPP_NUMBER||"";return <main><section style={{background:"var(--forest)",color:"white",padding:"70px 0"}}><div className="wrap"><p className="eyebrow">Kami siap mendengar</p><h1 className="serif" style={{fontWeight:400,fontSize:60,margin:"12px 0"}}>Mari mulai percakapan.</h1><p style={{color:"#d1d8ce",maxWidth:520,lineHeight:1.8}}>Ceritakan kebutuhan acara, jumlah tamu, atau pertanyaan Anda. Kami akan membantu menemukan sajian yang tepat.</p></div></section><section className="section"><div className="wrap contact-grid" style={{display:"grid",gridTemplateColumns:".85fr 1.15fr",gap:38,alignItems:"start"}}><div><p className="eyebrow">Informasi bisnis</p><h2 className="section-title">Temukan kami.</h2><div style={{display:"grid",gap:18,marginTop:25}}>{s?.address&&<div style={{display:"flex",gap:14}}><MapPin color="var(--gold)"/><div><b>Alamat</b><p className="muted" style={{fontSize:13,lineHeight:1.6}}>{s.address}</p></div></div>}{s?.phone&&<a href={`tel:${s.phone}`} style={{display:"flex",gap:14}}><Phone color="var(--gold)"/>{s.phone}</a>}{s?.email&&<a href={`mailto:${s.email}`} style={{display:"flex",gap:14}}><Mail color="var(--gold)"/>{s.email}</a>}{s?.instagram&&<a href={s.instagram} target="_blank" rel="noreferrer" style={{display:"flex",gap:14}}><Instagram color="var(--gold)"/>Instagram Shafata Catering</a>}{wa&&<a className="btn" href={`https://wa.me/${wa.replace(/\D/g,"")}`} target="_blank" rel="noreferrer" style={{marginTop:10}}>Chat WhatsApp</a>}{!s?.address&&!s?.phone&&!s?.email&&!wa&&<p className="muted" style={{fontSize:13,lineHeight:1.8}}>Informasi kontak bisnis akan tampil setelah diatur melalui dashboard admin.</p>}</div>{s?.mapUrl&&<div style={{marginTop:28,border:"1px solid #e9e7df",height:270}}><iframe title="Lokasi Shafata Catering di Google Maps" src={s.mapUrl} width="100%" height="100%" style={{border:0}} loading="lazy" referrerPolicy="no-referrer-when-downgrade"/></div>}</div>{wa?<ContactForm whatsapp={wa}/>:<div className="card" style={{padding:28}}><p>Lengkapi nomor WhatsApp Shafata Catering pada dashboard admin agar pesan dapat diteruskan.</p></div>}</div></section></main>}
+import type { Metadata } from "next";
+import { Instagram, MapPin, Phone, Mail } from "lucide-react";
+import { db } from "@/lib/db";
+import { ContactForm } from "@/components/contact-form";
+
+export const metadata: Metadata = {
+  title: "Kontak Shafata Catering",
+  description: "Hubungi Shafata Catering untuk pemesanan, konsultasi menu, dan informasi layanan catering.",
+};
+
+export default async function Kontak() {
+  const settings = await db.businessSettings.findUnique({ where: { id: "main" } });
+  const whatsapp = settings?.whatsapp || process.env.WHATSAPP_NUMBER || "";
+  const contacts = [
+    settings?.address && { icon: MapPin, label: "Alamat", value: settings.address },
+    settings?.phone && { icon: Phone, label: "Telepon", value: settings.phone, href: `tel:${settings.phone}` },
+    settings?.email && { icon: Mail, label: "Email", value: settings.email, href: `mailto:${settings.email}` },
+    settings?.instagram && { icon: Instagram, label: "Instagram", value: "Instagram Shafata Catering", href: settings.instagram },
+  ].filter(Boolean) as { icon: typeof MapPin; label: string; value: string; href?: string }[];
+
+  return (
+    <main>
+      <section className="page-band"><div className="wrap">
+        <p className="eyebrow">Kami siap mendengar</p>
+        <h1>Mari mulai percakapan.</h1>
+        <p>Ceritakan kebutuhan acara, jumlah tamu, atau pertanyaan Anda. Kami akan membantu menemukan sajian yang tepat.</p>
+      </div></section>
+      <section className="section"><div className="wrap contact-grid">
+        <div>
+          <p className="eyebrow">Informasi bisnis</p><h2 className="section-title">Temukan kami.</h2>
+          <div className="contact-info">
+            {contacts.map(({ icon: Icon, label, value, href }) => {
+              const content = <><Icon size={19} aria-hidden="true"/><span><strong>{label}</strong><br/><span className="muted">{value}</span></span></>;
+              return href ? <a className="contact-row" key={label} href={href} target={href.startsWith("http") ? "_blank" : undefined} rel={href.startsWith("http") ? "noreferrer" : undefined}>{content}</a> : <div className="contact-row" key={label}>{content}</div>;
+            })}
+            {!contacts.length && <p className="muted">Informasi kontak bisnis akan tampil setelah diatur melalui dashboard admin.</p>}
+            {whatsapp && <a className="btn" href={`https://wa.me/${whatsapp.replace(/\D/g, "")}`} target="_blank" rel="noreferrer">Chat WhatsApp</a>}
+          </div>
+          {settings?.mapUrl && <div className="map-frame"><iframe title="Lokasi Shafata Catering di Google Maps" src={settings.mapUrl} loading="lazy" referrerPolicy="no-referrer-when-downgrade"/></div>}
+        </div>
+        {whatsapp ? <ContactForm whatsapp={whatsapp}/> : <div className="form-card"><p>Lengkapi nomor WhatsApp Shafata Catering pada dashboard admin agar pertanyaan dapat dikirim.</p></div>}
+      </div></section>
+    </main>
+  );
+}
