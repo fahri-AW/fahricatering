@@ -1,0 +1,2379 @@
+[
+  {
+    "sourceId": "CAT001",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Ayam Goreng",
+    "slug": "nasi-box-ayam-goreng",
+    "description": "Nasi putih, ayam goreng, lalapan, sambal, dan pelengkap.",
+    "price": 22000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "ayam goreng",
+      "lalapan",
+      "sambal",
+      "pelengkap."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box ayam goreng makanan indonesia"
+  },
+  {
+    "sourceId": "CAT002",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Ayam Bakar",
+    "slug": "nasi-box-ayam-bakar",
+    "description": "Nasi putih, ayam bakar kecap, tumis sayur, dan sambal.",
+    "price": 25000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "ayam bakar kecap",
+      "tumis sayur",
+      "sambal."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box ayam bakar makanan indonesia"
+  },
+  {
+    "sourceId": "CAT003",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Ayam Kecap",
+    "slug": "nasi-box-ayam-kecap",
+    "description": "Nasi putih, ayam kecap, sayuran, dan kerupuk.",
+    "price": 23000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "ayam kecap",
+      "sayuran",
+      "kerupuk."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box ayam kecap makanan indonesia"
+  },
+  {
+    "sourceId": "CAT004",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Ayam Geprek",
+    "slug": "nasi-box-ayam-geprek",
+    "description": "Nasi putih, ayam geprek, sambal, dan lalapan.",
+    "price": 22000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "ayam geprek",
+      "sambal",
+      "lalapan."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box ayam geprek makanan indonesia"
+  },
+  {
+    "sourceId": "CAT005",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Ayam Penyet",
+    "slug": "nasi-box-ayam-penyet",
+    "description": "Nasi putih, ayam penyet, sambal, tahu, dan tempe.",
+    "price": 23000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "ayam penyet",
+      "sambal",
+      "tahu",
+      "tempe."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box ayam penyet makanan indonesia"
+  },
+  {
+    "sourceId": "CAT006",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Ayam Teriyaki",
+    "slug": "nasi-box-ayam-teriyaki",
+    "description": "Nasi putih, ayam teriyaki, dan tumis sayuran.",
+    "price": 25000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "ayam teriyaki",
+      "tumis sayuran."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box ayam teriyaki makanan indonesia"
+  },
+  {
+    "sourceId": "CAT007",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Ayam Saus Mentega",
+    "slug": "nasi-box-ayam-saus-mentega",
+    "description": "Nasi putih, ayam saus mentega, dan sayuran.",
+    "price": 26000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "ayam saus mentega",
+      "sayuran."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box ayam saus mentega makanan indonesia"
+  },
+  {
+    "sourceId": "CAT008",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Rendang",
+    "slug": "nasi-box-rendang",
+    "description": "Nasi putih, rendang sapi, sayuran, dan sambal.",
+    "price": 30000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "rendang sapi",
+      "sayuran",
+      "sambal."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box rendang makanan indonesia"
+  },
+  {
+    "sourceId": "CAT009",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Empal Gepuk",
+    "slug": "nasi-box-empal-gepuk",
+    "description": "Nasi putih, empal gepuk, lalapan, dan sambal.",
+    "price": 29000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "empal gepuk",
+      "lalapan",
+      "sambal."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box empal gepuk makanan indonesia"
+  },
+  {
+    "sourceId": "CAT010",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Daging Lada Hitam",
+    "slug": "nasi-box-daging-lada-hitam",
+    "description": "Nasi putih, daging lada hitam, dan sayuran.",
+    "price": 30000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "daging lada hitam",
+      "sayuran."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box daging lada hitam makanan indonesia"
+  },
+  {
+    "sourceId": "CAT011",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Ikan Balado",
+    "slug": "nasi-box-ikan-balado",
+    "description": "Nasi putih, ikan balado, tumis sayur, dan pelengkap.",
+    "price": 24000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "ikan balado",
+      "tumis sayur",
+      "pelengkap."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box ikan balado makanan indonesia"
+  },
+  {
+    "sourceId": "CAT012",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Ikan Fillet Asam Manis",
+    "slug": "nasi-box-ikan-fillet-asam-manis",
+    "description": "Nasi putih, ikan fillet asam manis, dan sayuran.",
+    "price": 28000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "ikan fillet asam manis",
+      "sayuran."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box ikan fillet asam manis makanan indonesia"
+  },
+  {
+    "sourceId": "CAT013",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Lele Goreng",
+    "slug": "nasi-box-lele-goreng",
+    "description": "Nasi putih, lele goreng, lalapan, dan sambal.",
+    "price": 20000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "lele goreng",
+      "lalapan",
+      "sambal."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box lele goreng makanan indonesia"
+  },
+  {
+    "sourceId": "CAT014",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Telur Balado",
+    "slug": "nasi-box-telur-balado",
+    "description": "Nasi putih, telur balado, tempe, dan sayuran.",
+    "price": 18000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "telur balado",
+      "tempe",
+      "sayuran."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box telur balado makanan indonesia"
+  },
+  {
+    "sourceId": "CAT015",
+    "sourceCategory": "Nasi Box",
+    "category": "Nasi Box",
+    "name": "Nasi Box Cumi Saus Padang",
+    "slug": "nasi-box-cumi-saus-padang",
+    "description": "Nasi putih, cumi saus Padang, dan tumis sayur.",
+    "price": 32000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi putih",
+      "cumi saus Padang",
+      "tumis sayur."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nasi box cumi saus padang makanan indonesia"
+  },
+  {
+    "sourceId": "CAT016",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Ayam Goreng Kremes",
+    "slug": "ayam-goreng-kremes",
+    "description": "Ayam goreng dengan kremesan gurih.",
+    "price": 18000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam goreng dengan kremesan gurih."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ayam goreng kremes makanan indonesia"
+  },
+  {
+    "sourceId": "CAT017",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Ayam Bakar Madu",
+    "slug": "ayam-bakar-madu",
+    "description": "Ayam bakar dengan olesan madu.",
+    "price": 22000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam bakar dengan olesan madu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ayam bakar madu makanan indonesia"
+  },
+  {
+    "sourceId": "CAT018",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Ayam Bakar Kecap",
+    "slug": "ayam-bakar-kecap",
+    "description": "Ayam bakar berbumbu kecap.",
+    "price": 20000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam bakar berbumbu kecap."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ayam bakar kecap makanan indonesia"
+  },
+  {
+    "sourceId": "CAT019",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Ayam Goreng Lengkuas",
+    "slug": "ayam-goreng-lengkuas",
+    "description": "Ayam goreng dengan serundeng lengkuas.",
+    "price": 19000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam goreng dengan serundeng lengkuas."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ayam goreng lengkuas makanan indonesia"
+  },
+  {
+    "sourceId": "CAT020",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Ayam Rica-Rica",
+    "slug": "ayam-rica-rica",
+    "description": "Ayam berbumbu rica-rica pedas.",
+    "price": 21000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam berbumbu rica-rica pedas."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ayam rica-rica makanan indonesia"
+  },
+  {
+    "sourceId": "CAT021",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Ayam Woku",
+    "slug": "ayam-woku",
+    "description": "Ayam berbumbu woku dengan aroma rempah.",
+    "price": 22000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam berbumbu woku dengan aroma rempah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ayam woku makanan indonesia"
+  },
+  {
+    "sourceId": "CAT022",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Ayam Saus Tiram",
+    "slug": "ayam-saus-tiram",
+    "description": "Ayam tumis saus tiram.",
+    "price": 22000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam tumis saus tiram."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ayam saus tiram makanan indonesia"
+  },
+  {
+    "sourceId": "CAT023",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Ayam Lada Hitam",
+    "slug": "ayam-lada-hitam",
+    "description": "Ayam dengan saus lada hitam.",
+    "price": 23000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam dengan saus lada hitam."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ayam lada hitam makanan indonesia"
+  },
+  {
+    "sourceId": "CAT024",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Ayam Asam Manis",
+    "slug": "ayam-asam-manis",
+    "description": "Ayam dengan saus asam manis.",
+    "price": 22000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam dengan saus asam manis."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ayam asam manis makanan indonesia"
+  },
+  {
+    "sourceId": "CAT025",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Opor Ayam",
+    "slug": "opor-ayam",
+    "description": "Ayam dengan kuah santan berbumbu.",
+    "price": 20000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam dengan kuah santan berbumbu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "opor ayam makanan indonesia"
+  },
+  {
+    "sourceId": "CAT026",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Ayam Kalasan",
+    "slug": "ayam-kalasan",
+    "description": "Ayam berbumbu manis gurih khas Kalasan.",
+    "price": 20000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam berbumbu manis gurih khas Kalasan."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ayam kalasan makanan indonesia"
+  },
+  {
+    "sourceId": "CAT027",
+    "sourceCategory": "Olahan Ayam",
+    "category": "Olahan Ayam",
+    "name": "Ayam Betutu",
+    "slug": "ayam-betutu",
+    "description": "Ayam berbumbu rempah khas Bali.",
+    "price": 25000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ayam berbumbu rempah khas Bali."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ayam betutu makanan indonesia"
+  },
+  {
+    "sourceId": "CAT028",
+    "sourceCategory": "Olahan Daging Sapi",
+    "category": "Olahan Daging Sapi",
+    "name": "Rendang Sapi",
+    "slug": "rendang-sapi",
+    "description": "Daging sapi dimasak dengan santan dan rempah.",
+    "price": 28000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Daging sapi dimasak dengan santan dan rempah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "rendang sapi makanan indonesia"
+  },
+  {
+    "sourceId": "CAT029",
+    "sourceCategory": "Olahan Daging Sapi",
+    "category": "Olahan Daging Sapi",
+    "name": "Semur Daging",
+    "slug": "semur-daging",
+    "description": "Daging sapi dengan kuah kecap berbumbu.",
+    "price": 25000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Daging sapi dengan kuah kecap berbumbu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "semur daging makanan indonesia"
+  },
+  {
+    "sourceId": "CAT030",
+    "sourceCategory": "Olahan Daging Sapi",
+    "category": "Olahan Daging Sapi",
+    "name": "Empal Gepuk",
+    "slug": "empal-gepuk",
+    "description": "Daging sapi empuk dengan bumbu gurih manis.",
+    "price": 26000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Daging sapi empuk dengan bumbu gurih manis."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "empal gepuk makanan indonesia"
+  },
+  {
+    "sourceId": "CAT031",
+    "sourceCategory": "Olahan Daging Sapi",
+    "category": "Olahan Daging Sapi",
+    "name": "Daging Sapi Lada Hitam",
+    "slug": "daging-sapi-lada-hitam",
+    "description": "Irisan daging sapi dengan saus lada hitam.",
+    "price": 28000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Irisan daging sapi dengan saus lada hitam."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "daging sapi lada hitam makanan indonesia"
+  },
+  {
+    "sourceId": "CAT032",
+    "sourceCategory": "Olahan Daging Sapi",
+    "category": "Olahan Daging Sapi",
+    "name": "Sapi Teriyaki",
+    "slug": "sapi-teriyaki",
+    "description": "Daging sapi dengan saus teriyaki.",
+    "price": 27000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Daging sapi dengan saus teriyaki."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "sapi teriyaki makanan indonesia"
+  },
+  {
+    "sourceId": "CAT033",
+    "sourceCategory": "Olahan Daging Sapi",
+    "category": "Olahan Daging Sapi",
+    "name": "Sapi Saus Tiram",
+    "slug": "sapi-saus-tiram",
+    "description": "Daging sapi tumis saus tiram.",
+    "price": 27000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Daging sapi tumis saus tiram."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "sapi saus tiram makanan indonesia"
+  },
+  {
+    "sourceId": "CAT034",
+    "sourceCategory": "Olahan Daging Sapi",
+    "category": "Olahan Daging Sapi",
+    "name": "Dendeng Balado",
+    "slug": "dendeng-balado",
+    "description": "Dendeng sapi dengan sambal balado.",
+    "price": 28000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Dendeng sapi dengan sambal balado."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "dendeng balado makanan indonesia"
+  },
+  {
+    "sourceId": "CAT035",
+    "sourceCategory": "Olahan Daging Sapi",
+    "category": "Olahan Daging Sapi",
+    "name": "Oseng Mercon Sapi",
+    "slug": "oseng-mercon-sapi",
+    "description": "Daging sapi tumis cabai pedas.",
+    "price": 27000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Daging sapi tumis cabai pedas."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "oseng mercon sapi makanan indonesia"
+  },
+  {
+    "sourceId": "CAT036",
+    "sourceCategory": "Olahan Daging Sapi",
+    "category": "Olahan Daging Sapi",
+    "name": "Tongseng Sapi",
+    "slug": "tongseng-sapi",
+    "description": "Daging sapi dengan kuah rempah dan sayuran.",
+    "price": 28000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Daging sapi dengan kuah rempah dan sayuran."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "tongseng sapi makanan indonesia"
+  },
+  {
+    "sourceId": "CAT037",
+    "sourceCategory": "Olahan Daging Sapi",
+    "category": "Olahan Daging Sapi",
+    "name": "Rawon Daging",
+    "slug": "rawon-daging",
+    "description": "Sup daging sapi berkuah kluwek.",
+    "price": 27000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Sup daging sapi berkuah kluwek."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "rawon daging makanan indonesia"
+  },
+  {
+    "sourceId": "CAT038",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Gurame Asam Manis",
+    "slug": "gurame-asam-manis",
+    "description": "Ikan gurame dengan saus asam manis.",
+    "price": 30000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ikan gurame dengan saus asam manis."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "gurame asam manis makanan indonesia"
+  },
+  {
+    "sourceId": "CAT039",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Gurame Bakar",
+    "slug": "gurame-bakar",
+    "description": "Ikan gurame bakar berbumbu.",
+    "price": 30000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ikan gurame bakar berbumbu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "gurame bakar makanan indonesia"
+  },
+  {
+    "sourceId": "CAT040",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Ikan Goreng Sambal Matah",
+    "slug": "ikan-goreng-sambal-matah",
+    "description": "Ikan goreng dengan sambal matah.",
+    "price": 24000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ikan goreng dengan sambal matah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ikan goreng sambal matah makanan indonesia"
+  },
+  {
+    "sourceId": "CAT041",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Ikan Bakar Kecap",
+    "slug": "ikan-bakar-kecap",
+    "description": "Ikan bakar dengan bumbu kecap.",
+    "price": 25000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ikan bakar dengan bumbu kecap."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ikan bakar kecap makanan indonesia"
+  },
+  {
+    "sourceId": "CAT042",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Ikan Balado",
+    "slug": "ikan-balado",
+    "description": "Ikan dengan sambal balado.",
+    "price": 23000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ikan dengan sambal balado."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ikan balado makanan indonesia"
+  },
+  {
+    "sourceId": "CAT043",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Ikan Pesmol",
+    "slug": "ikan-pesmol",
+    "description": "Ikan dengan bumbu kuning pesmol.",
+    "price": 24000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ikan dengan bumbu kuning pesmol."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "ikan pesmol makanan indonesia"
+  },
+  {
+    "sourceId": "CAT044",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Pepes Ikan",
+    "slug": "pepes-ikan",
+    "description": "Ikan berbumbu rempah dibungkus daun pisang.",
+    "price": 22000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ikan berbumbu rempah dibungkus daun pisang."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "pepes ikan makanan indonesia"
+  },
+  {
+    "sourceId": "CAT045",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Udang Saus Padang",
+    "slug": "udang-saus-padang",
+    "description": "Udang dengan saus Padang pedas gurih.",
+    "price": 30000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Udang dengan saus Padang pedas gurih."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "udang saus padang makanan indonesia"
+  },
+  {
+    "sourceId": "CAT046",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Udang Asam Manis",
+    "slug": "udang-asam-manis",
+    "description": "Udang dengan saus asam manis.",
+    "price": 29000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Udang dengan saus asam manis."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "udang asam manis makanan indonesia"
+  },
+  {
+    "sourceId": "CAT047",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Udang Goreng Tepung",
+    "slug": "udang-goreng-tepung",
+    "description": "Udang berbalut tepung renyah.",
+    "price": 28000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Udang berbalut tepung renyah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "udang goreng tepung makanan indonesia"
+  },
+  {
+    "sourceId": "CAT048",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Cumi Saus Tiram",
+    "slug": "cumi-saus-tiram",
+    "description": "Cumi tumis saus tiram.",
+    "price": 29000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Cumi tumis saus tiram."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "cumi saus tiram makanan indonesia"
+  },
+  {
+    "sourceId": "CAT049",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Cumi Saus Padang",
+    "slug": "cumi-saus-padang",
+    "description": "Cumi dengan saus Padang.",
+    "price": 30000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Cumi dengan saus Padang."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "cumi saus padang makanan indonesia"
+  },
+  {
+    "sourceId": "CAT050",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Cumi Goreng Tepung",
+    "slug": "cumi-goreng-tepung",
+    "description": "Cumi goreng berbalut tepung.",
+    "price": 28000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Cumi goreng berbalut tepung."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "cumi goreng tepung makanan indonesia"
+  },
+  {
+    "sourceId": "CAT051",
+    "sourceCategory": "Ikan dan Seafood",
+    "category": "Ikan dan Seafood",
+    "name": "Lele Goreng",
+    "slug": "lele-goreng",
+    "description": "Lele goreng dengan bumbu gurih.",
+    "price": 16000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Lele goreng dengan bumbu gurih."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "lele goreng makanan indonesia"
+  },
+  {
+    "sourceId": "CAT052",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Capcay Goreng",
+    "slug": "capcay-goreng",
+    "description": "Aneka sayuran tumis dengan bumbu gurih.",
+    "price": 12000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Aneka sayuran tumis dengan bumbu gurih."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "capcay goreng makanan indonesia"
+  },
+  {
+    "sourceId": "CAT053",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Capcay Kuah",
+    "slug": "capcay-kuah",
+    "description": "Aneka sayuran dalam kuah ringan.",
+    "price": 12000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Aneka sayuran dalam kuah ringan."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "capcay kuah makanan indonesia"
+  },
+  {
+    "sourceId": "CAT054",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Tumis Kangkung",
+    "slug": "tumis-kangkung",
+    "description": "Kangkung tumis bawang dan cabai.",
+    "price": 9000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kangkung tumis bawang dan cabai."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "tumis kangkung makanan indonesia"
+  },
+  {
+    "sourceId": "CAT055",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Tumis Buncis",
+    "slug": "tumis-buncis",
+    "description": "Buncis tumis bumbu sederhana.",
+    "price": 10000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Buncis tumis bumbu sederhana."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "tumis buncis makanan indonesia"
+  },
+  {
+    "sourceId": "CAT056",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Cah Brokoli",
+    "slug": "cah-brokoli",
+    "description": "Brokoli tumis bawang putih.",
+    "price": 14000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Brokoli tumis bawang putih."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "cah brokoli makanan indonesia"
+  },
+  {
+    "sourceId": "CAT057",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Cah Kailan",
+    "slug": "cah-kailan",
+    "description": "Kailan tumis saus gurih.",
+    "price": 15000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kailan tumis saus gurih."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "cah kailan makanan indonesia"
+  },
+  {
+    "sourceId": "CAT058",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Tumis Tauge",
+    "slug": "tumis-tauge",
+    "description": "Tauge tumis dengan daun bawang.",
+    "price": 9000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Tauge tumis dengan daun bawang."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "tumis tauge makanan indonesia"
+  },
+  {
+    "sourceId": "CAT059",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Sayur Asem",
+    "slug": "sayur-asem",
+    "description": "Sayur berkuah asam segar.",
+    "price": 10000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Sayur berkuah asam segar."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "sayur asem makanan indonesia"
+  },
+  {
+    "sourceId": "CAT060",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Sayur Lodeh",
+    "slug": "sayur-lodeh",
+    "description": "Sayuran dengan kuah santan.",
+    "price": 11000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Sayuran dengan kuah santan."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "sayur lodeh makanan indonesia"
+  },
+  {
+    "sourceId": "CAT061",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Urap Sayur",
+    "slug": "urap-sayur",
+    "description": "Sayuran rebus dengan kelapa berbumbu.",
+    "price": 11000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Sayuran rebus dengan kelapa berbumbu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "urap sayur makanan indonesia"
+  },
+  {
+    "sourceId": "CAT062",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Karedok",
+    "slug": "karedok",
+    "description": "Sayuran segar dengan saus kacang.",
+    "price": 12000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Sayuran segar dengan saus kacang."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "karedok makanan indonesia"
+  },
+  {
+    "sourceId": "CAT063",
+    "sourceCategory": "Sayuran",
+    "category": "Sayuran",
+    "name": "Oseng Tempe",
+    "slug": "oseng-tempe",
+    "description": "Tempe tumis kecap dan bumbu.",
+    "price": 9000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Tempe tumis kecap dan bumbu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "oseng tempe makanan indonesia"
+  },
+  {
+    "sourceId": "CAT064",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Perkedel Kentang",
+    "slug": "perkedel-kentang",
+    "description": "Perkedel kentang goreng berbumbu.",
+    "price": 5000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Perkedel kentang goreng berbumbu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "perkedel kentang makanan indonesia"
+  },
+  {
+    "sourceId": "CAT065",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Tahu Goreng",
+    "slug": "tahu-goreng",
+    "description": "Tahu goreng gurih.",
+    "price": 3000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Tahu goreng gurih."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "tahu goreng makanan indonesia"
+  },
+  {
+    "sourceId": "CAT066",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Tempe Goreng",
+    "slug": "tempe-goreng",
+    "description": "Tempe goreng berbumbu.",
+    "price": 3000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Tempe goreng berbumbu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "tempe goreng makanan indonesia"
+  },
+  {
+    "sourceId": "CAT067",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Telur Balado",
+    "slug": "telur-balado",
+    "description": "Telur rebus dengan sambal balado.",
+    "price": 6000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Telur rebus dengan sambal balado."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "telur balado makanan indonesia"
+  },
+  {
+    "sourceId": "CAT068",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Telur Dadar",
+    "slug": "telur-dadar",
+    "description": "Telur dadar berbumbu.",
+    "price": 5000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Telur dadar berbumbu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "telur dadar makanan indonesia"
+  },
+  {
+    "sourceId": "CAT069",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Sambal Goreng Kentang",
+    "slug": "sambal-goreng-kentang",
+    "description": "Kentang potong dengan sambal berbumbu.",
+    "price": 9000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kentang potong dengan sambal berbumbu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "sambal goreng kentang makanan indonesia"
+  },
+  {
+    "sourceId": "CAT070",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Sambal Goreng Ati",
+    "slug": "sambal-goreng-ati",
+    "description": "Hati ayam dengan sambal goreng.",
+    "price": 12000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Hati ayam dengan sambal goreng."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "sambal goreng ati makanan indonesia"
+  },
+  {
+    "sourceId": "CAT071",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Bakwan Jagung",
+    "slug": "bakwan-jagung",
+    "description": "Bakwan jagung renyah.",
+    "price": 4000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Bakwan jagung renyah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "bakwan jagung makanan indonesia"
+  },
+  {
+    "sourceId": "CAT072",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Tahu Isi",
+    "slug": "tahu-isi",
+    "description": "Tahu goreng berisi sayuran.",
+    "price": 4000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Tahu goreng berisi sayuran."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "tahu isi makanan indonesia"
+  },
+  {
+    "sourceId": "CAT073",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Sate Ayam",
+    "slug": "sate-ayam",
+    "description": "Sate ayam dengan bumbu kacang.",
+    "price": 18000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Sate ayam dengan bumbu kacang."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "sate ayam makanan indonesia"
+  },
+  {
+    "sourceId": "CAT074",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Sate Telur Puyuh",
+    "slug": "sate-telur-puyuh",
+    "description": "Telur puyuh tusuk berbumbu.",
+    "price": 12000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Telur puyuh tusuk berbumbu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "sate telur puyuh makanan indonesia"
+  },
+  {
+    "sourceId": "CAT075",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Kerupuk Udang",
+    "slug": "kerupuk-udang",
+    "description": "Kerupuk udang renyah.",
+    "price": 3000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kerupuk udang renyah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "kerupuk udang makanan indonesia"
+  },
+  {
+    "sourceId": "CAT076",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Sambal Terasi",
+    "slug": "sambal-terasi",
+    "description": "Sambal terasi pedas.",
+    "price": 3000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Sambal terasi pedas."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "sambal terasi makanan indonesia"
+  },
+  {
+    "sourceId": "CAT077",
+    "sourceCategory": "Lauk Tambahan",
+    "category": "Lauk Tambahan",
+    "name": "Sambal Matah",
+    "slug": "sambal-matah",
+    "description": "Sambal matah khas Bali.",
+    "price": 5000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Sambal matah khas Bali."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "sambal matah makanan indonesia"
+  },
+  {
+    "sourceId": "CAT078",
+    "sourceCategory": "Paket Prasmanan",
+    "category": "Paket Prasmanan",
+    "name": "Paket Prasmanan Hemat",
+    "slug": "paket-prasmanan-hemat",
+    "description": "Nasi, satu lauk ayam, satu sayur, sambal, dan kerupuk.",
+    "price": 35000,
+    "unit": "orang",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi",
+      "satu lauk ayam",
+      "satu sayur",
+      "sambal",
+      "kerupuk."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "paket prasmanan hemat makanan indonesia"
+  },
+  {
+    "sourceId": "CAT079",
+    "sourceCategory": "Paket Prasmanan",
+    "category": "Paket Prasmanan",
+    "name": "Paket Prasmanan Reguler",
+    "slug": "paket-prasmanan-reguler",
+    "description": "Nasi, ayam, satu lauk tambahan, sayur, sambal, dan buah.",
+    "price": 45000,
+    "unit": "orang",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi",
+      "ayam",
+      "satu lauk tambahan",
+      "sayur",
+      "sambal",
+      "buah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "paket prasmanan reguler makanan indonesia"
+  },
+  {
+    "sourceId": "CAT080",
+    "sourceCategory": "Paket Prasmanan",
+    "category": "Paket Prasmanan",
+    "name": "Paket Prasmanan Premium",
+    "slug": "paket-prasmanan-premium",
+    "description": "Nasi, ayam, daging, sayur, sambal, dan dessert.",
+    "price": 60000,
+    "unit": "orang",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi",
+      "ayam",
+      "daging",
+      "sayur",
+      "sambal",
+      "dessert."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "paket prasmanan premium makanan indonesia"
+  },
+  {
+    "sourceId": "CAT081",
+    "sourceCategory": "Paket Prasmanan",
+    "category": "Paket Prasmanan",
+    "name": "Paket Prasmanan Spesial",
+    "slug": "paket-prasmanan-spesial",
+    "description": "Nasi, ayam, seafood, daging, dua sayur, dan dessert.",
+    "price": 75000,
+    "unit": "orang",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi",
+      "ayam",
+      "seafood",
+      "daging",
+      "dua sayur",
+      "dessert."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "paket prasmanan spesial makanan indonesia"
+  },
+  {
+    "sourceId": "CAT082",
+    "sourceCategory": "Paket Prasmanan",
+    "category": "Paket Prasmanan",
+    "name": "Paket Prasmanan Wedding",
+    "slug": "paket-prasmanan-wedding",
+    "description": "Paket lengkap untuk acara pernikahan dengan beberapa pilihan lauk dan dessert.",
+    "price": 95000,
+    "unit": "orang",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Paket lengkap untuk acara pernikahan dengan beberapa pilihan lauk dan dessert."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "paket prasmanan wedding makanan indonesia"
+  },
+  {
+    "sourceId": "CAT083",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Risoles Mayo",
+    "slug": "risoles-mayo",
+    "description": "Risoles isi smoked beef, telur, dan mayones.",
+    "price": 5000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Risoles isi smoked beef",
+      "telur",
+      "mayones."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "risoles mayo makanan indonesia"
+  },
+  {
+    "sourceId": "CAT084",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Risoles Sayur",
+    "slug": "risoles-sayur",
+    "description": "Risoles isi sayuran.",
+    "price": 3500,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Risoles isi sayuran."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "risoles sayur makanan indonesia"
+  },
+  {
+    "sourceId": "CAT085",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Pastel",
+    "slug": "pastel",
+    "description": "Pastel renyah isi sayuran.",
+    "price": 3500,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Pastel renyah isi sayuran."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "pastel makanan indonesia"
+  },
+  {
+    "sourceId": "CAT086",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Lemper Ayam",
+    "slug": "lemper-ayam",
+    "description": "Ketan isi ayam berbumbu.",
+    "price": 4000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ketan isi ayam berbumbu."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "lemper ayam makanan indonesia"
+  },
+  {
+    "sourceId": "CAT087",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Lemper Abon",
+    "slug": "lemper-abon",
+    "description": "Ketan isi abon.",
+    "price": 4500,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Ketan isi abon."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "lemper abon makanan indonesia"
+  },
+  {
+    "sourceId": "CAT088",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Kroket Kentang",
+    "slug": "kroket-kentang",
+    "description": "Kroket kentang isi sayuran.",
+    "price": 4000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kroket kentang isi sayuran."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "kroket kentang makanan indonesia"
+  },
+  {
+    "sourceId": "CAT089",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Bolu Kukus",
+    "slug": "bolu-kukus",
+    "description": "Bolu kukus lembut.",
+    "price": 3000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Bolu kukus lembut."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "bolu kukus makanan indonesia"
+  },
+  {
+    "sourceId": "CAT090",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Brownies Potong",
+    "slug": "brownies-potong",
+    "description": "Brownies cokelat potong.",
+    "price": 5000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Brownies cokelat potong."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "brownies potong makanan indonesia"
+  },
+  {
+    "sourceId": "CAT091",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Pisang Cokelat",
+    "slug": "pisang-cokelat",
+    "description": "Pisang gulung kulit renyah isi cokelat.",
+    "price": 3500,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Pisang gulung kulit renyah isi cokelat."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "pisang cokelat makanan indonesia"
+  },
+  {
+    "sourceId": "CAT092",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Donat Mini",
+    "slug": "donat-mini",
+    "description": "Donat mini dengan topping sederhana.",
+    "price": 3000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Donat mini dengan topping sederhana."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "donat mini makanan indonesia"
+  },
+  {
+    "sourceId": "CAT093",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Dadar Gulung",
+    "slug": "dadar-gulung",
+    "description": "Kue dadar isi kelapa manis.",
+    "price": 3000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kue dadar isi kelapa manis."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "dadar gulung makanan indonesia"
+  },
+  {
+    "sourceId": "CAT094",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Klepon",
+    "slug": "klepon",
+    "description": "Kue ketan isi gula merah dan kelapa.",
+    "price": 3000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kue ketan isi gula merah dan kelapa."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "klepon makanan indonesia"
+  },
+  {
+    "sourceId": "CAT095",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Onde-Onde",
+    "slug": "onde-onde",
+    "description": "Bola ketan isi kacang hijau.",
+    "price": 3500,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Bola ketan isi kacang hijau."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "onde-onde makanan indonesia"
+  },
+  {
+    "sourceId": "CAT096",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Kue Lapis",
+    "slug": "kue-lapis",
+    "description": "Kue lapis tepung beras.",
+    "price": 3000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kue lapis tepung beras."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "kue lapis makanan indonesia"
+  },
+  {
+    "sourceId": "CAT097",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Nagasari",
+    "slug": "nagasari",
+    "description": "Kue pisang kukus dalam daun pisang.",
+    "price": 3000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kue pisang kukus dalam daun pisang."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "nagasari makanan indonesia"
+  },
+  {
+    "sourceId": "CAT098",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Serabi",
+    "slug": "serabi",
+    "description": "Kue serabi tradisional.",
+    "price": 4000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kue serabi tradisional."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "serabi makanan indonesia"
+  },
+  {
+    "sourceId": "CAT099",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Kue Lumpur",
+    "slug": "kue-lumpur",
+    "description": "Kue lembut berbahan kentang.",
+    "price": 3500,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kue lembut berbahan kentang."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "kue lumpur makanan indonesia"
+  },
+  {
+    "sourceId": "CAT100",
+    "sourceCategory": "Snack Box",
+    "category": "Snack Box",
+    "name": "Sosis Solo",
+    "slug": "sosis-solo",
+    "description": "Kulit dadar isi ayam suwir.",
+    "price": 4000,
+    "unit": "pcs",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Kulit dadar isi ayam suwir."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "sosis solo makanan indonesia"
+  },
+  {
+    "sourceId": "CAT101",
+    "sourceCategory": "Dessert",
+    "category": "Kue & Dessert",
+    "name": "Puding Cokelat",
+    "slug": "puding-cokelat",
+    "description": "Puding rasa cokelat dalam cup.",
+    "price": 7000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Puding rasa cokelat dalam cup."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "puding cokelat makanan indonesia"
+  },
+  {
+    "sourceId": "CAT102",
+    "sourceCategory": "Dessert",
+    "category": "Kue & Dessert",
+    "name": "Puding Mangga",
+    "slug": "puding-mangga",
+    "description": "Puding rasa mangga dalam cup.",
+    "price": 7000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Puding rasa mangga dalam cup."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "puding mangga makanan indonesia"
+  },
+  {
+    "sourceId": "CAT103",
+    "sourceCategory": "Dessert",
+    "category": "Kue & Dessert",
+    "name": "Puding Buah",
+    "slug": "puding-buah",
+    "description": "Puding dengan potongan buah.",
+    "price": 8000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Puding dengan potongan buah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "puding buah makanan indonesia"
+  },
+  {
+    "sourceId": "CAT104",
+    "sourceCategory": "Dessert",
+    "category": "Kue & Dessert",
+    "name": "Salad Buah",
+    "slug": "salad-buah",
+    "description": "Potongan buah dengan saus salad.",
+    "price": 12000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Potongan buah dengan saus salad."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "salad buah makanan indonesia"
+  },
+  {
+    "sourceId": "CAT105",
+    "sourceCategory": "Dessert",
+    "category": "Kue & Dessert",
+    "name": "Es Buah",
+    "slug": "es-buah",
+    "description": "Campuran buah segar dengan sirup dan es.",
+    "price": 10000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Campuran buah segar dengan sirup dan es."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "es buah makanan indonesia"
+  },
+  {
+    "sourceId": "CAT106",
+    "sourceCategory": "Dessert",
+    "category": "Kue & Dessert",
+    "name": "Es Campur",
+    "slug": "es-campur",
+    "description": "Campuran isian manis dengan santan dan es.",
+    "price": 10000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Campuran isian manis dengan santan dan es."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "es campur makanan indonesia"
+  },
+  {
+    "sourceId": "CAT107",
+    "sourceCategory": "Dessert",
+    "category": "Kue & Dessert",
+    "name": "Kolak Pisang",
+    "slug": "kolak-pisang",
+    "description": "Pisang dalam kuah santan gula merah.",
+    "price": 8000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Pisang dalam kuah santan gula merah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "kolak pisang makanan indonesia"
+  },
+  {
+    "sourceId": "CAT108",
+    "sourceCategory": "Dessert",
+    "category": "Kue & Dessert",
+    "name": "Brownies Cokelat",
+    "slug": "brownies-cokelat",
+    "description": "Brownies cokelat potong.",
+    "price": 9000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Brownies cokelat potong."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "brownies cokelat makanan indonesia"
+  },
+  {
+    "sourceId": "CAT109",
+    "sourceCategory": "Dessert",
+    "category": "Kue & Dessert",
+    "name": "Agar-Agar Buah",
+    "slug": "agar-agar-buah",
+    "description": "Agar-agar dengan potongan buah.",
+    "price": 7000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Agar-agar dengan potongan buah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "agar-agar buah makanan indonesia"
+  },
+  {
+    "sourceId": "CAT110",
+    "sourceCategory": "Dessert",
+    "category": "Kue & Dessert",
+    "name": "Fruit Cocktail",
+    "slug": "fruit-cocktail",
+    "description": "Campuran buah dengan kuah manis.",
+    "price": 12000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Campuran buah dengan kuah manis."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "fruit cocktail makanan indonesia"
+  },
+  {
+    "sourceId": "CAT111",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Es Teh Manis",
+    "slug": "es-teh-manis",
+    "description": "Teh manis dingin.",
+    "price": 5000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Teh manis dingin."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "es teh manis makanan indonesia"
+  },
+  {
+    "sourceId": "CAT112",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Teh Hangat",
+    "slug": "teh-hangat",
+    "description": "Teh hangat.",
+    "price": 4000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Teh hangat."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "teh hangat makanan indonesia"
+  },
+  {
+    "sourceId": "CAT113",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Es Jeruk",
+    "slug": "es-jeruk",
+    "description": "Minuman jeruk segar dingin.",
+    "price": 7000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Minuman jeruk segar dingin."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "es jeruk makanan indonesia"
+  },
+  {
+    "sourceId": "CAT114",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Jeruk Hangat",
+    "slug": "jeruk-hangat",
+    "description": "Minuman jeruk hangat.",
+    "price": 7000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Minuman jeruk hangat."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "jeruk hangat makanan indonesia"
+  },
+  {
+    "sourceId": "CAT115",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Es Lemon Tea",
+    "slug": "es-lemon-tea",
+    "description": "Teh lemon dingin.",
+    "price": 7000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Teh lemon dingin."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "es lemon tea makanan indonesia"
+  },
+  {
+    "sourceId": "CAT116",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Jus Alpukat",
+    "slug": "jus-alpukat",
+    "description": "Jus alpukat segar.",
+    "price": 12000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Jus alpukat segar."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "jus alpukat makanan indonesia"
+  },
+  {
+    "sourceId": "CAT117",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Jus Mangga",
+    "slug": "jus-mangga",
+    "description": "Jus mangga segar.",
+    "price": 10000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Jus mangga segar."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "jus mangga makanan indonesia"
+  },
+  {
+    "sourceId": "CAT118",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Jus Jambu",
+    "slug": "jus-jambu",
+    "description": "Jus jambu biji.",
+    "price": 9000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Jus jambu biji."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "jus jambu makanan indonesia"
+  },
+  {
+    "sourceId": "CAT119",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Jus Melon",
+    "slug": "jus-melon",
+    "description": "Jus melon segar.",
+    "price": 9000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Jus melon segar."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "jus melon makanan indonesia"
+  },
+  {
+    "sourceId": "CAT120",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Jus Semangka",
+    "slug": "jus-semangka",
+    "description": "Jus semangka segar.",
+    "price": 9000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Jus semangka segar."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "jus semangka makanan indonesia"
+  },
+  {
+    "sourceId": "CAT121",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Es Cincau",
+    "slug": "es-cincau",
+    "description": "Minuman cincau dengan es.",
+    "price": 7000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Minuman cincau dengan es."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "es cincau makanan indonesia"
+  },
+  {
+    "sourceId": "CAT122",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Es Cendol",
+    "slug": "es-cendol",
+    "description": "Cendol dengan santan dan gula merah.",
+    "price": 8000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Cendol dengan santan dan gula merah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "es cendol makanan indonesia"
+  },
+  {
+    "sourceId": "CAT123",
+    "sourceCategory": "Minuman",
+    "category": "Minuman",
+    "name": "Air Mineral",
+    "slug": "air-mineral",
+    "description": "Air mineral kemasan.",
+    "price": 4000,
+    "unit": "porsi",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Air mineral kemasan."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "air mineral makanan indonesia"
+  },
+  {
+    "sourceId": "CAT124",
+    "sourceCategory": "Paket Catering Harian",
+    "category": "Paket Catering Harian",
+    "name": "Paket Harian Ekonomis",
+    "slug": "paket-harian-ekonomis",
+    "description": "Nasi, satu lauk, sayur, dan sambal.",
+    "price": 20000,
+    "unit": "paket",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi",
+      "satu lauk",
+      "sayur",
+      "sambal."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "paket harian ekonomis makanan indonesia"
+  },
+  {
+    "sourceId": "CAT125",
+    "sourceCategory": "Paket Catering Harian",
+    "category": "Paket Catering Harian",
+    "name": "Paket Harian Reguler",
+    "slug": "paket-harian-reguler",
+    "description": "Nasi, lauk ayam atau ikan, sayur, dan pelengkap.",
+    "price": 25000,
+    "unit": "paket",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi",
+      "lauk ayam atau ikan",
+      "sayur",
+      "pelengkap."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "paket harian reguler makanan indonesia"
+  },
+  {
+    "sourceId": "CAT126",
+    "sourceCategory": "Paket Catering Harian",
+    "category": "Paket Catering Harian",
+    "name": "Paket Harian Komplit",
+    "slug": "paket-harian-komplit",
+    "description": "Nasi, lauk utama, lauk tambahan, sayur, dan buah.",
+    "price": 30000,
+    "unit": "paket",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Nasi",
+      "lauk utama",
+      "lauk tambahan",
+      "sayur",
+      "buah."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "paket harian komplit makanan indonesia"
+  },
+  {
+    "sourceId": "CAT127",
+    "sourceCategory": "Paket Catering Harian",
+    "category": "Paket Catering Harian",
+    "name": "Paket Mingguan",
+    "slug": "paket-mingguan",
+    "description": "Paket makan siang enam hari dengan menu berganti.",
+    "price": 165000,
+    "unit": "paket",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Paket makan siang enam hari dengan menu berganti."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "paket mingguan makanan indonesia"
+  },
+  {
+    "sourceId": "CAT128",
+    "sourceCategory": "Paket Catering Harian",
+    "category": "Paket Catering Harian",
+    "name": "Paket Bulanan",
+    "slug": "paket-bulanan",
+    "description": "Paket makan siang dua puluh enam hari dengan menu berganti.",
+    "price": 650000,
+    "unit": "paket",
+    "minimumOrder": 1,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85",
+    "contents": [
+      "Paket makan siang dua puluh enam hari dengan menu berganti."
+    ],
+    "featured": false,
+    "active": true,
+    "imageSearchKeyword": "paket bulanan makanan indonesia"
+  }
+]
