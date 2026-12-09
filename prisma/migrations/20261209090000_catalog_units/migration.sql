@@ -1,0 +1,9 @@
+-- Correct the units and minimum order for the original catalog seed items.
+-- This is a one-time correction so existing installations display accurate order quantities.
+UPDATE "Product" SET "unit" = 'box', "minimumOrder" = 20 WHERE "slug" = 'nasi-box-nusantara';
+UPDATE "Product" SET "unit" = 'porsi', "minimumOrder" = 50 WHERE "slug" = 'prasmanan-selera-keluarga';
+UPDATE "Product" SET "unit" = 'box', "minimumOrder" = 20 WHERE "slug" = 'snack-box-sore-hari';
+UPDATE "Product" SET "unit" = 'porsi', "minimumOrder" = 100 WHERE "slug" = 'pesta-pernikahan-elegan';
+UPDATE "Product" SET "unit" = 'paket', "minimumOrder" = 20 WHERE "slug" = 'paket-meeting-produktif';
+UPDATE "Product" SET "unit" = 'box', "minimumOrder" = 5 WHERE "slug" = 'dessert-box-cokelat';
+UPDATE "Product" SET "unit" = 'gelas', "minimumOrder" = 20 WHERE "slug" = 'es-teh-lemon-segar';
